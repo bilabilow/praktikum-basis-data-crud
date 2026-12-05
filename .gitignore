@@ -1,0 +1,12 @@
+# Python Virtual Environment & Cache
+venv/
+_pycache_/
+*.pyc
+
+# Node.js Dependencies & Environment
+node_modules/
+.env
+
+# File Sistem Operasi
+.DS_Store
+Thumbs.db
