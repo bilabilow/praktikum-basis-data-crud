@@ -1,7 +1,10 @@
 PRAKTIKUM BASIS DATA — CRUD SISTEM INFORMASI PERPUSTAKAAN
 
-Nama: Salsabila Shakira
+
+Nama: Salsabila Syakira
+
 NIM: 26091397163
+
 Kelas: 2026Inter
 
 ---
