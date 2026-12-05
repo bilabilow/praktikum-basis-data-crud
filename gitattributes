@@ -1,0 +1,6 @@
+# Pastikan source code aplikasi ikut dihitung pada GitHub Languages
+*.php linguist-detectable=true
+*.js linguist-detectable=true
+*.py linguist-detectable=true
+*.html linguist-detectable=true
+*.css linguist-detectable=true
