@@ -1,12 +1,22 @@
-# Python Virtual Environment & Cache
-venv/
-_pycache_/
-*.pyc
-
-# Node.js Dependencies & Environment
-node_modules/
+# File konfigurasi lokal
 .env
 
-# File Sistem Operasi
+# File sementara
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node.js
+node_modules/
+
+# Editor
+.vscode/
+
+# File sistem
 .DS_Store
 Thumbs.db
