@@ -1,0 +1,13 @@
+{
+  "name": "perpus-javascript",
+  "version": "1.0.0",
+  "description": "Sistem Informasi Perpustakaan menggunakan JavaScript, Node.js, Express, dan MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.14.0"
+  }
+}
