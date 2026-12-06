@@ -1,4 +1,21 @@
-# Pastikan source code aplikasi ikut dihitung pada GitHub Languages
-*.php linguist-detectable=true
-*.js linguist-detectable=true
-*.py linguist-detectable=true
+# Pengaturan format file
+* text=auto
+
+# Bahasa pemrograman
+*.php text eol=lf linguist-detectable=true
+*.py text eol=lf linguist-detectable=true
+*.js text eol=lf linguist-detectable=true
+
+# Tampilan web
+*.html text eol=lf linguist-detectable=true
+*.css text eol=lf linguist-detectable=true
+
+# File dokumentasi dan database
+*.md text eol=lf
+*.sql text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+
+# Abaikan file hasil generate
+venv/** linguist-vendored=true
+node_modules/** linguist-vendored=true
